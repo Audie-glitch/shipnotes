@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# GitHub Pages build output (not on main)
+dist-pages
+dist-ssr
+.env
+tokens
+.wrangler
